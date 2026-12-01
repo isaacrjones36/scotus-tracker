@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T16:57:34.973Z",
+ "generatedAt": "2026-12-01T07:44:22.089Z",
  "term": 2026,
  "sources": {
   "oyez": {
    "ok": true,
-   "count": 38
+   "count": 39
   },
   "opinions": {
    "ok": true,
@@ -395,6 +395,16 @@
    "question": "Does the phrase “goods or services from a video tape service provider,” as used in the Video Privacy Protection Act’s definition of “consumer,” refer to all of a video tape service provider’s goods or services or only to its audiovisual goods or services?",
    "href": "https://api.oyez.org/cases/2026/25-459",
    "oyez": "https://www.oyez.org/cases/2026/25-459"
+  },
+  {
+   "docket": "25-1408",
+   "name": "Goldman Sachs Bank USA v. Brown",
+   "granted": "2026-11-06",
+   "argued": null,
+   "decided": null,
+   "question": null,
+   "href": "https://api.oyez.org/cases/2026/25-1408",
+   "oyez": "https://www.oyez.org/cases/2026/25-1408"
   }
  ],
  "opinions": [
@@ -414,6 +424,22 @@
   }
  ],
  "articles": [
+  {
+   "title": "Court appears divided on whether school employees may sue for sex discrimination under Title IX",
+   "link": "https://www.scotusblog.com/2026/11/court-appears-divided-on-whether-school-employees-may-sue-for-sex-discrimination-under-title-ix/",
+   "date": "2026-12-01",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Justices appear likely to find that termination of asylum blocks green card access",
+   "link": "https://www.scotusblog.com/2026/11/justices-appear-likely-to-find-that-termination-of-asylum-blocks-green-card-access/",
+   "date": "2026-11-30",
+   "author": "Kelsey Dallas",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
   {
    "title": "The major questions doctrine’s mistaken premise",
    "link": "https://www.scotusblog.com/2026/11/the-major-questions-doctrines-mistaken-premise/",
@@ -595,22 +621,6 @@
    "link": "https://www.scotusblog.com/2026/11/five-major-issues-that-may-still-make-it-onto-this-terms-oral-argument-docket/",
    "date": "2026-11-19",
    "author": "Kelsey Dallas",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "The Supreme Court and congressional investigations",
-   "link": "https://www.scotusblog.com/2026/11/the-supreme-court-and-congressional-investigations/",
-   "date": "2026-11-19",
-   "author": "Kelsey Dallas",
-   "summary": "Plus, will the Supreme Court take up this Top Gun-related case?",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "The Supreme Court before it stood apart",
-   "link": "https://www.scotusblog.com/2026/11/the-supreme-court-before-it-stood-apart/",
-   "date": "2026-11-18",
-   "author": "Mark Miller",
    "summary": "",
    "source": "SCOTUSblog"
   }
