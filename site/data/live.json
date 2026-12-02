@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T07:44:22.089Z",
+ "generatedAt": "2026-12-02T05:48:39.836Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -130,7 +130,7 @@
    "docket": "25-183",
    "name": "Crowther v. Board of Regents of the University System of Georgia",
    "granted": "2026-05-18",
-   "argued": null,
+   "argued": "2026-11-30",
    "decided": null,
    "question": "Does Title IX give employees of federally funded educational institutions the right to sue for sex discrimination in employment?",
    "href": "https://api.oyez.org/cases/2026/25-183",
@@ -280,7 +280,7 @@
    "docket": "25-842",
    "name": "Wassily v. Blanche",
    "granted": "2026-06-29",
-   "argued": null,
+   "argued": "2026-11-30",
    "decided": null,
    "question": "Can a noncitizen whose asylum status has been terminated apply to become a lawful permanent resident based on having once been granted asylum?",
    "href": "https://api.oyez.org/cases/2026/25-842",
@@ -420,10 +420,50 @@
    "docket": "26A476",
    "name": "FCC v. Brown",
    "author": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/26pdf/26a476_k537.pdf"
+   "pdf": "https://www.supremecourt.gov/opinions/26pdf/610us1r01_gebh.pdf"
   }
  ],
  "articles": [
+  {
+   "title": "Justices send mixed signals about how to decide case on Alaska’s seizure of plane for carrying beer",
+   "link": "https://www.scotusblog.com/2026/12/justices-send-mixed-signals-on-how-to-decide-case-on-alaskas-seizure-of-plane-for-carrying-beer/",
+   "date": "2026-12-01",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Are originalists listening to the past – or inventing it?",
+   "link": "https://www.scotusblog.com/2026/12/are-originalists-listening-to-the-past-or-inventing-it/",
+   "date": "2026-12-01",
+   "author": "Saul Cornell",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "The Supreme Court’s erosion of the ability to sue to enforce federal statutes",
+   "link": "https://www.scotusblog.com/2026/12/the-supreme-courts-steady-erosion-of-the-ability-to-sue-to-enforce-federal-statutes/",
+   "date": "2026-12-01",
+   "author": "Erwin Chemerinsky",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "What to know about SCOTUSblog’s new live blog",
+   "link": "https://www.scotusblog.com/2026/12/what-to-know-about-scotusblogs-new-live-blog/",
+   "date": "2026-12-01",
+   "author": "Kelsey Dallas, SCOTUSblog Staff",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "What a case on a seized airplane could mean for big business",
+   "link": "https://www.scotusblog.com/2026/12/what-a-case-on-a-seized-airplane-could-mean-for-big-business/",
+   "date": "2026-12-01",
+   "author": "Kelsey Dallas, Blake Fox",
+   "summary": "Plus, key takeaways from Monday’s two arguments.",
+   "source": "SCOTUSblog"
+  },
   {
    "title": "Court appears divided on whether school employees may sue for sex discrimination under Title IX",
    "link": "https://www.scotusblog.com/2026/11/court-appears-divided-on-whether-school-employees-may-sue-for-sex-discrimination-under-title-ix/",
@@ -581,46 +621,6 @@
    "link": "https://www.scotusblog.com/2026/11/criminal-law-is-constitutional-law/",
    "date": "2026-11-20",
    "author": "Rory Little",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Even justices have regrets",
-   "link": "https://www.scotusblog.com/2026/11/even-justices-have-regrets/",
-   "date": "2026-11-20",
-   "author": "Nora Collins",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Trump administration brings climate grant dispute to SCOTUS",
-   "link": "https://www.scotusblog.com/2026/11/trump-administration-brings-climate-grant-dispute-to-scotus/",
-   "date": "2026-11-20",
-   "author": "Kelsey Dallas, Nora Collins",
-   "summary": "But the administration withdrew an interim docket request.",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Trump administration withdraws application to Supreme Court to block lower court ruling on protected status for Venezuelan nationals",
-   "link": "https://www.scotusblog.com/2026/11/trump-administration-asks-supreme-court-to-block-lower-court-ruling-keeping-protected-status-in-/",
-   "date": "2026-11-19",
-   "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Calls for court packing fail the test of history",
-   "link": "https://www.scotusblog.com/2026/11/calls-for-court-packing-fail-the-test-of-history/",
-   "date": "2026-11-19",
-   "author": "Jordan J. Ballor , Logan Tantibanchachai",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Five major issues that may still make it onto this term’s oral argument docket",
-   "link": "https://www.scotusblog.com/2026/11/five-major-issues-that-may-still-make-it-onto-this-terms-oral-argument-docket/",
-   "date": "2026-11-19",
-   "author": "Kelsey Dallas",
    "summary": "",
    "source": "SCOTUSblog"
   }
