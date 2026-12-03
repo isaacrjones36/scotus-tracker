@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-02T05:48:39.836Z",
+ "generatedAt": "2026-12-03T10:16:54.682Z",
  "term": 2026,
  "sources": {
   "oyez": {
    "ok": true,
-   "count": 39
+   "count": 42
   },
   "opinions": {
    "ok": true,
@@ -402,9 +402,39 @@
    "granted": "2026-11-06",
    "argued": null,
    "decided": null,
-   "question": null,
+   "question": "Can a bankruptcy court refuse to enforce a valid arbitration agreement when a debtor sues a creditor for collecting debt in violation of the bankruptcy stay?",
    "href": "https://api.oyez.org/cases/2026/25-1408",
    "oyez": "https://www.oyez.org/cases/2026/25-1408"
+  },
+  {
+   "docket": "25-246",
+   "name": "Jouppi v. Alaska",
+   "granted": "2026-07-20",
+   "argued": "2026-12-01",
+   "decided": null,
+   "question": "Must courts assess a specific defendant’s actual conduct, rather than the general nature of the offense, when deciding whether a fine or forfeiture is unconstitutionally excessive?",
+   "href": "https://api.oyez.org/cases/2026/25-246",
+   "oyez": "https://www.oyez.org/cases/2026/25-246"
+  },
+  {
+   "docket": "25-944",
+   "name": "Robinhood Markets, Inc. v. Sodha",
+   "granted": "2026-11-13",
+   "argued": null,
+   "decided": null,
+   "question": "Can a company be held liable for omitting important mid-quarter financial results from its stock offering documents without first asking whether the omission made a specific statement in those documents misleading?",
+   "href": "https://api.oyez.org/cases/2026/25-944",
+   "oyez": "https://www.oyez.org/cases/2026/25-944"
+  },
+  {
+   "docket": "26-239",
+   "name": "Mullin v. Refugee and Immigrant Center for Education and Legal Services",
+   "granted": "2026-11-13",
+   "argued": null,
+   "decided": null,
+   "question": "Is the President’s 2025 order that blocks people who enter illegally across the southern border from applying for asylum lawful, and does a federal law bar a court from issuing one order covering the entire affected group?",
+   "href": "https://api.oyez.org/cases/2026/26-239",
+   "oyez": "https://www.oyez.org/cases/2026/26-239"
   }
  ],
  "opinions": [
@@ -413,7 +443,7 @@
    "docket": "26A560",
    "name": "Mullin v. Friends of the Ruidosa Church",
    "author": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/26pdf/26a560_onkq.pdf"
+   "pdf": "https://www.supremecourt.gov/opinions/26pdf/610us1r02_g3bi.pdf"
   },
   {
    "date": "2026-10-14",
@@ -424,6 +454,38 @@
   }
  ],
  "articles": [
+  {
+   "title": "A half-dozen Thanksgiving leftovers",
+   "link": "https://www.scotusblog.com/2026/12/a-half-dozen-thanksgiving-leftovers/",
+   "date": "2026-12-02",
+   "author": "John Elwood",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+   "link": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
+   "date": "2026-12-02",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Justices to consider parents’ right to challenge gender transition policies for children in shelters",
+   "link": "https://www.scotusblog.com/2026/12/justices-to-consider-parents-right-to-challenge-gender-transition-policies-for-children-in-shelt/",
+   "date": "2026-12-02",
+   "author": "Kelsey Dallas",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Second Amendment in the spotlight",
+   "link": "https://www.scotusblog.com/2026/12/second-amendment-is-in-the-spotlight/",
+   "date": "2026-12-02",
+   "author": "Kelsey Dallas",
+   "summary": "We will be live blogging as the court hears argument in a major gun-rights case.",
+   "source": "SCOTUSblog"
+  },
   {
    "title": "Justices send mixed signals about how to decide case on Alaska’s seizure of plane for carrying beer",
    "link": "https://www.scotusblog.com/2026/12/justices-send-mixed-signals-on-how-to-decide-case-on-alaskas-seizure-of-plane-for-carrying-beer/",
@@ -473,7 +535,7 @@
    "source": "SCOTUSblog"
   },
   {
-   "title": "Justices appear likely to find that termination of asylum blocks green card access",
+   "title": "Justices seem likely to find that termination of asylum blocks green card access",
    "link": "https://www.scotusblog.com/2026/11/justices-appear-likely-to-find-that-termination-of-asylum-blocks-green-card-access/",
    "date": "2026-11-30",
    "author": "Kelsey Dallas",
@@ -589,38 +651,6 @@
    "link": "https://www.scotusblog.com/2026/11/justice-ketanji-brown-jackson-and-the-arc-of-the-law/",
    "date": "2026-11-23",
    "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "The Supreme Court and profanity",
-   "link": "https://www.scotusblog.com/2026/11/the-supreme-court-and-profanity/",
-   "date": "2026-11-23",
-   "author": "Anastasia Boden",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Justice Sotomayor addresses Supreme Court term limits",
-   "link": "https://www.scotusblog.com/2026/11/justice-sotomayor-addresses-supreme-court-term-limits/",
-   "date": "2026-11-23",
-   "author": "Kelsey Dallas, Nora Collins",
-   "summary": "Plus, even justices have regrets.",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "The next round of Supreme Court forecasts",
-   "link": "https://www.scotusblog.com/2026/11/the-next-round-of-supreme-court-forecasts/",
-   "date": "2026-11-21",
-   "author": "SCOTUSblog Staff",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Criminal law is constitutional law",
-   "link": "https://www.scotusblog.com/2026/11/criminal-law-is-constitutional-law/",
-   "date": "2026-11-20",
-   "author": "Rory Little",
    "summary": "",
    "source": "SCOTUSblog"
   }
