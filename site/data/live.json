@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T10:16:54.682Z",
+ "generatedAt": "2026-12-04T07:19:26.182Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -270,7 +270,7 @@
    "docket": "25-238",
    "name": "Viramontes v. Cook County, Illinois",
    "granted": "2026-06-30",
-   "argued": null,
+   "argued": "2026-12-02",
    "decided": null,
    "question": "Does the Second Amendment protect an individual’s right to own AR-15-style and similar semiautomatic rifles?",
    "href": "https://api.oyez.org/cases/2026/25-238",
@@ -455,6 +455,46 @@
  ],
  "articles": [
   {
+   "title": "Court declines to block enforcement of school vaccine requirement",
+   "link": "https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/",
+   "date": "2026-12-03",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Fort Hood shooter asks Supreme Court to put his execution on hold",
+   "link": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
+   "date": "2026-12-03",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "The Trump administration’s troubling erasure of due process in third-country removals",
+   "link": "https://www.scotusblog.com/2026/12/the-trump-administrations-troubling-erasure-of-due-process-in-third-country-removals/",
+   "date": "2026-12-03",
+   "author": "César Cuauhtémoc García Hernández",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "School shootings hang over a solemn argument",
+   "link": "https://www.scotusblog.com/2026/12/school-shootings-hang-over-a-solemn-argument/",
+   "date": "2026-12-03",
+   "author": "Mark Walsh",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Key takeaways from a major argument on gun rights",
+   "link": "https://www.scotusblog.com/2026/12/key-takeaways-from-a-major-argument-on-gun-rights/",
+   "date": "2026-12-03",
+   "author": "Kelsey Dallas",
+   "summary": "Plus, are more tariff battles coming?",
+   "source": "SCOTUSblog"
+  },
+  {
    "title": "A half-dozen Thanksgiving leftovers",
    "link": "https://www.scotusblog.com/2026/12/a-half-dozen-thanksgiving-leftovers/",
    "date": "2026-12-02",
@@ -611,46 +651,6 @@
    "link": "https://www.scotusblog.com/2026/11/refugees-asylum-and-supreme-court-exceptionalism/",
    "date": "2026-11-24",
    "author": "Martin Flaherty",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Which justices favor the Trump administration the most (and least) on the emergency docket?",
-   "link": "https://www.scotusblog.com/2026/11/which-justices-favor-the-trump-administration-the-most-and-least-on-the-emergency-docket/",
-   "date": "2026-11-24",
-   "author": "Adam Feldman",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "What do these Supreme Court plaintiffs have in common?",
-   "link": "https://www.scotusblog.com/2026/11/what-do-these-supreme-court-plaintiffs-have-in-common/",
-   "date": "2026-11-24",
-   "author": "Blake Fox",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Last-minute surprise shuffles Second Amendment case",
-   "link": "https://www.scotusblog.com/2026/11/last-minute-surprise-shuffles-second-amendment-case/",
-   "date": "2026-11-24",
-   "author": "Kelsey Dallas, Blake Fox",
-   "summary": "Plus, the Supreme Court and profanity.",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "The Second Amendment and an \"unusually dangerous\" approach to dicta",
-   "link": "https://www.scotusblog.com/2026/11/the-second-amendment-and-an-unusually-dangerous-approach-to-dicta/",
-   "date": "2026-11-23",
-   "author": "Andrew Willinger",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Justice Ketanji Brown Jackson and the arc of the law",
-   "link": "https://www.scotusblog.com/2026/11/justice-ketanji-brown-jackson-and-the-arc-of-the-law/",
-   "date": "2026-11-23",
-   "author": "Amy Howe",
    "summary": "",
    "source": "SCOTUSblog"
   }
