@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T07:19:26.182Z",
+ "generatedAt": "2026-12-04T17:01:25.891Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -455,6 +455,22 @@
  ],
  "articles": [
   {
+   "title": "Justices to consider voting requirements in Arizona",
+   "link": "https://www.scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/",
+   "date": "2026-12-04",
+   "author": "Ronald Mann",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "The December sitting so far",
+   "link": "https://www.scotusblog.com/2026/12/the-december-sitting-so-far/",
+   "date": "2026-12-04",
+   "author": "Kelsey Dallas, Nora Collins",
+   "summary": "Plus, we may soon hear about new grants.",
+   "source": "SCOTUSblog"
+  },
+  {
    "title": "Court declines to block enforcement of school vaccine requirement",
    "link": "https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/",
    "date": "2026-12-03",
@@ -511,7 +527,7 @@
    "source": "SCOTUSblog"
   },
   {
-   "title": "Justices to consider parents’ right to challenge gender transition policies for children in shelters",
+   "title": "Court to hear parents’ right to challenge gender transition policies for children in shelters",
    "link": "https://www.scotusblog.com/2026/12/justices-to-consider-parents-right-to-challenge-gender-transition-policies-for-children-in-shelt/",
    "date": "2026-12-02",
    "author": "Kelsey Dallas",
@@ -636,22 +652,6 @@
    "date": "2026-11-25",
    "author": "Kelsey Dallas, Amy Howe",
    "summary": "What to expect during the first week of the December argument session.",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Supreme Court defers decision on whether to dismiss major gun case",
-   "link": "https://www.scotusblog.com/2026/11/supreme-court-defers-decision-on-whether-to-dismiss-major-gun-case/",
-   "date": "2026-11-24",
-   "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Refugees, asylum, and Supreme Court exceptionalism",
-   "link": "https://www.scotusblog.com/2026/11/refugees-asylum-and-supreme-court-exceptionalism/",
-   "date": "2026-11-24",
-   "author": "Martin Flaherty",
-   "summary": "",
    "source": "SCOTUSblog"
   }
  ]
