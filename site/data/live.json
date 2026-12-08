@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:52:32.908Z",
+ "generatedAt": "2026-12-08T03:33:06.765Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -180,7 +180,7 @@
    "docket": "25-965",
    "name": "Grand v. City of University Heights, Ohio",
    "granted": "2026-06-30",
-   "argued": null,
+   "argued": "2026-12-09",
    "decided": null,
    "question": "Does the First Amendment’s chilling-effect doctrine allow a plaintiff to bring a lawsuit based on government threats that deterred religious exercise and assembly, even without a final land-use decision from the government?",
    "href": "https://api.oyez.org/cases/2026/25-965",
@@ -210,7 +210,7 @@
    "docket": "25-840",
    "name": "International Partners for Ethical Care, Inc. v. Ferguson",
    "granted": "2026-06-29",
-   "argued": null,
+   "argued": "2026-12-07",
    "decided": null,
    "question": "Do parents have standing to challenge state laws that provide for alternative notification procedures when a runaway minor seeks gender-affirming care, rather than standard parental notification protocols?",
    "href": "https://api.oyez.org/cases/2026/25-840",
@@ -250,7 +250,7 @@
    "docket": "25-1017",
    "name": "Republican National Committee v. Mi Familia Vota",
    "granted": "2026-06-29",
-   "argued": null,
+   "argued": "2026-12-08",
    "decided": null,
    "question": "Does the National Voter Registration Act or a federal consent decree prohibit Arizona from requiring voter-registration applicants to provide documentary proof of U.S. citizenship, and does the National Voter Registration Act prohibit Arizona from canceling the registrations of non-citizens within 90 days of a federal election?",
    "href": "https://api.oyez.org/cases/2026/25-1017",
@@ -290,7 +290,7 @@
    "docket": "26-426",
    "name": "Department of Homeland Security v. D. V. D.",
    "granted": "2026-09-29",
-   "argued": null,
+   "argued": "2026-12-09",
    "decided": null,
    "question": "Does federal immigration law require the government to notify noncitizens and give them an opportunity to assert fear of persecution or torture before removing them to a country not named in their removal orders?",
    "href": "https://api.oyez.org/cases/2026/26-426",
@@ -454,6 +454,38 @@
   }
  ],
  "articles": [
+  {
+   "title": "Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illinois House speaker",
+   "link": "https://www.scotusblog.com/2026/12/supreme-court-declines-to-act-on-several-trump-linked-petitions-turns-down-cases-involving-pro-p/",
+   "date": "2026-12-07",
+   "author": "Kelsey Dallas, Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Court to hear argument on whether man’s religious-rights case can go forward",
+   "link": "https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/",
+   "date": "2026-12-07",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "SCOTUSblog Forums: In conversation with the ACLU",
+   "link": "https://www.scotusblog.com/2026/12/scotusblog-forums-in-conversation-with-the-aclu/",
+   "date": "2026-12-07",
+   "author": "SCOTUSblog",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "A new addition to the oral argument docket",
+   "link": "https://www.scotusblog.com/2026/12/new-addition-to-the-oral-argument-docket/",
+   "date": "2026-12-07",
+   "author": "Kelsey Dallas, Nora Collins",
+   "summary": "More orders from Friday’s conference are expected this morning.",
+   "source": "SCOTUSblog"
+  },
   {
    "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
    "link": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
@@ -619,38 +651,6 @@
    "link": "https://www.scotusblog.com/2026/11/the-major-questions-doctrines-mistaken-premise/",
    "date": "2026-11-30",
    "author": "Chad Squitieri",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Court to hear major gun-rights case on whether AR-15s and similar semiautomatic rifles can be banned",
-   "link": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/",
-   "date": "2026-11-30",
-   "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "The December oral argument session begins",
-   "link": "https://www.scotusblog.com/2026/11/the-december-oral-argument-session-begins/",
-   "date": "2026-11-30",
-   "author": "Kelsey Dallas",
-   "summary": "Plus, when should we expect opinion announcements?",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Court to determine if Alaska’s seizure of pilot’s plane for carrying beer violates the Eighth Amendment",
-   "link": "https://www.scotusblog.com/2026/11/court-to-determine-if-alaskas-seizure-of-pilots-plane-for-carrying-beer-violates-the-eighth-amen/",
-   "date": "2026-11-27",
-   "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Court to hear argument on whether school employees may bring suit under Title IX",
-   "link": "https://www.scotusblog.com/2026/11/court-to-hear-argument-on-whether-school-employees-may-bring-suit-under-title-ix/",
-   "date": "2026-11-25",
-   "author": "Amy Howe",
    "summary": "",
    "source": "SCOTUSblog"
   }
