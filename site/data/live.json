@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T02:38:25.665Z",
+ "generatedAt": "2026-12-09T18:59:04.312Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -8,7 +8,7 @@
   },
   "opinions": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "scotusblog": {
    "ok": true,
@@ -442,12 +442,19 @@
    "granted": "2026-12-04",
    "argued": null,
    "decided": null,
-   "question": null,
+   "question": "If a defendant asks the trial judge to acquit without explaining why the evidence is weak, can the defendant fully challenge the evidence on appeal?",
    "href": "https://api.oyez.org/cases/2026/25-1236",
    "oyez": "https://www.oyez.org/cases/2026/25-1236"
   }
  ],
  "opinions": [
+  {
+   "date": "2026-12-09",
+   "docket": "25-459",
+   "name": "Salazar v. Paramount Global",
+   "author": "NG",
+   "pdf": "https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf"
+  },
   {
    "date": "2026-11-09",
    "docket": "26A560",
@@ -464,6 +471,30 @@
   }
  ],
  "articles": [
+  {
+   "title": "A jurisprudence of constitutional doubt",
+   "link": "https://www.scotusblog.com/2026/12/a-jurisprudence-of-constitutional-doubt/",
+   "date": "2026-12-09",
+   "author": "Rachel Bayefsky",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Justices spar over Arizona voting requirements",
+   "link": "https://www.scotusblog.com/2026/12/justices-spar-over-arizona-voting-requirements/",
+   "date": "2026-12-09",
+   "author": "Ronald Mann",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "The first opinion announcement day",
+   "link": "https://www.scotusblog.com/2026/12/the-first-opinion-announcement-day/",
+   "date": "2026-12-09",
+   "author": "Kelsey Dallas, Nora Collins",
+   "summary": "We will be live blogging beginning at 9:30 a.m. EST.",
+   "source": "SCOTUSblog"
+  },
   {
    "title": "Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed",
    "link": "https://www.scotusblog.com/2026/12/justices-debate-whether-parents-challenge-to-gender-transition-policies-for-children-in-shelters/",
@@ -637,30 +668,6 @@
    "link": "https://www.scotusblog.com/2026/12/justices-send-mixed-signals-on-how-to-decide-case-on-alaskas-seizure-of-plane-for-carrying-beer/",
    "date": "2026-12-01",
    "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Are originalists listening to the past – or inventing it?",
-   "link": "https://www.scotusblog.com/2026/12/are-originalists-listening-to-the-past-or-inventing-it/",
-   "date": "2026-12-01",
-   "author": "Saul Cornell",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "The Supreme Court’s erosion of the ability to sue to enforce federal statutes",
-   "link": "https://www.scotusblog.com/2026/12/the-supreme-courts-steady-erosion-of-the-ability-to-sue-to-enforce-federal-statutes/",
-   "date": "2026-12-01",
-   "author": "Erwin Chemerinsky",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "What to know about SCOTUSblog’s new live blog",
-   "link": "https://www.scotusblog.com/2026/12/what-to-know-about-scotusblogs-new-live-blog/",
-   "date": "2026-12-01",
-   "author": "Kelsey Dallas, SCOTUSblog Staff",
    "summary": "",
    "source": "SCOTUSblog"
   }
