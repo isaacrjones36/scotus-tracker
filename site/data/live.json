@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:50:50.681Z",
+ "generatedAt": "2026-12-11T04:25:53.379Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -451,9 +451,9 @@
   {
    "date": "2026-12-09",
    "docket": "25-459",
-   "name": "Salazar v. Paramount Global",
+   "name": "Salazar v. Paramount Global Revisions : 12/10/26",
    "author": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf"
+   "pdf": "https://www.supremecourt.gov/opinions/26pdf/25-459_new_o7jp.pdf"
   },
   {
    "date": "2026-11-09",
@@ -472,7 +472,47 @@
  ],
  "articles": [
   {
-   "title": "Justices allow suit over data sharing based on decades-old video privacy law to proceed",
+   "title": "Trump administration asks justices to overturn or pause lower court ruling allowing protections for Venezuelan nationals",
+   "link": "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/",
+   "date": "2026-12-10",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Court hears argument arising from man’s attempt to have Jewish services in his home",
+   "link": "https://www.scotusblog.com/2026/12/court-hears-argument-stemming-from-mans-attempt-to-have-jewish-services-in-his-home/",
+   "date": "2026-12-10",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Guiding the lower courts?",
+   "link": "https://www.scotusblog.com/2026/12/guiding-the-lower-courts/",
+   "date": "2026-12-10",
+   "author": "Stephen Wermiel",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Forecasting the Supreme Court’s AR-15 decision: Five votes, but for what?",
+   "link": "https://www.scotusblog.com/2026/12/forecasting-the-supreme-courts-ar-15-decision-five-votes-but-for-what/",
+   "date": "2026-12-10",
+   "author": "Adam Feldman",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Justices hear third-country deportation case",
+   "link": "https://www.scotusblog.com/2026/12/justices-hear-third-country-deportation-case/",
+   "date": "2026-12-10",
+   "author": "Kelsey Dallas",
+   "summary": "Plus, the court decided a data privacy case.",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Court allows suit over data sharing based on decades-old video privacy law to proceed",
    "link": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/",
    "date": "2026-12-09",
    "author": "Amy Howe",
@@ -627,46 +667,6 @@
    "title": "Court declines to block enforcement of school vaccine requirement",
    "link": "https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/",
    "date": "2026-12-03",
-   "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "The Trump administration’s troubling erasure of due process in third-country removals",
-   "link": "https://www.scotusblog.com/2026/12/the-trump-administrations-troubling-erasure-of-due-process-in-third-country-removals/",
-   "date": "2026-12-03",
-   "author": "César Cuauhtémoc García Hernández",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "School shootings hang over a solemn argument",
-   "link": "https://www.scotusblog.com/2026/12/school-shootings-hang-over-a-solemn-argument/",
-   "date": "2026-12-03",
-   "author": "Mark Walsh",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Key takeaways from a major argument on gun rights",
-   "link": "https://www.scotusblog.com/2026/12/key-takeaways-from-a-major-argument-on-gun-rights/",
-   "date": "2026-12-03",
-   "author": "Kelsey Dallas",
-   "summary": "Plus, are more tariff battles coming?",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "A half-dozen Thanksgiving leftovers",
-   "link": "https://www.scotusblog.com/2026/12/a-half-dozen-thanksgiving-leftovers/",
-   "date": "2026-12-02",
-   "author": "John Elwood",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
-   "link": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
-   "date": "2026-12-02",
    "author": "Amy Howe",
    "summary": "",
    "source": "SCOTUSblog"
