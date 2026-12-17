@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T18:57:19.424Z",
+ "generatedAt": "2026-12-17T01:25:19.538Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -391,10 +391,13 @@
    "name": "Salazar v. Paramount Global",
    "granted": "2026-01-26",
    "argued": "2026-10-14",
-   "decided": null,
+   "decided": "2026-12-09",
    "question": "Does the phrase “goods or services from a video tape service provider,” as used in the Video Privacy Protection Act’s definition of “consumer,” refer to all of a video tape service provider’s goods or services or only to its audiovisual goods or services?",
    "href": "https://api.oyez.org/cases/2026/25-459",
-   "oyez": "https://www.oyez.org/cases/2026/25-459"
+   "oyez": "https://www.oyez.org/cases/2026/25-459",
+   "vote": "9–0",
+   "winner": "Salazar",
+   "conclusion": "A person qualifies as a “consumer” under the Video Privacy Protection Act if he rents, purchases, or subscribes to any good or service from a video tape service provider, and the good or service does not need to be a video. Justice Neil Gorsuch authored the unanimous 9-0 majority opinion. Courts give statutory words their ordinary public meaning at the time Congress passed the law, unless the word"
   },
   {
    "docket": "25-1408",
