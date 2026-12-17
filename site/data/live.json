@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:25:19.538Z",
+ "generatedAt": "2026-12-17T17:13:41.870Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -475,7 +475,31 @@
  ],
  "articles": [
   {
-   "title": "Supreme Court to decide constitutionality of large-capacity magazine bans",
+   "title": "Who writes the Supreme Court's unsigned emergency orders?",
+   "link": "https://www.scotusblog.com/2026/12/who-writes-the-supreme-courts-unsigned-emergency-orders/",
+   "date": "2026-12-17",
+   "author": "Taraleigh Davis",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Trump administration stumbles over basic questions at third-country removal oral argument",
+   "link": "https://www.scotusblog.com/2026/12/trump-administration-stumbles-over-basic-questions-at-third-country-removal-oral-argument/",
+   "date": "2026-12-17",
+   "author": "César Cuauhtémoc García Hernández",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Court adds major cases to oral argument docket",
+   "link": "https://www.scotusblog.com/2026/12/court-adds-major-cases-to-oral-argument-docket/",
+   "date": "2026-12-17",
+   "author": "Kelsey Dallas",
+   "summary": "The justices will address large-capacity magazines and E. Jean Carroll’s defamation suit against President Trump.",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "Justices to decide constitutionality of large-capacity magazine bans",
    "link": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
    "date": "2026-12-16",
    "author": "Amy Howe",
@@ -647,30 +671,6 @@
    "link": "https://www.scotusblog.com/2026/12/forecasting-the-supreme-courts-ar-15-decision-five-votes-but-for-what/",
    "date": "2026-12-10",
    "author": "Adam Feldman",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Justices hear third-country deportation case",
-   "link": "https://www.scotusblog.com/2026/12/justices-hear-third-country-deportation-case/",
-   "date": "2026-12-10",
-   "author": "Kelsey Dallas",
-   "summary": "Plus, the court decided a data privacy case.",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Court allows suit over data sharing based on decades-old video privacy law to proceed",
-   "link": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/",
-   "date": "2026-12-09",
-   "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries",
-   "link": "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/",
-   "date": "2026-12-09",
-   "author": "Amy Howe",
    "summary": "",
    "source": "SCOTUSblog"
   }
