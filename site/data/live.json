@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T02:08:52.090Z",
+ "generatedAt": "2026-12-21T20:15:38.112Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -485,6 +485,30 @@
  ],
  "articles": [
   {
+   "title": "Should the court find a friend to defend a conviction?",
+   "link": "https://www.scotusblog.com/2026/12/should-the-court-find-a-friend-to-defend-a-conviction/",
+   "date": "2026-12-21",
+   "author": "Daniel Harawa",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "SCOTUS and the pyrrhic Christmas creche",
+   "link": "https://www.scotusblog.com/2026/12/scotus-and-the-pyrrhic-christmas-creche/",
+   "date": "2026-12-21",
+   "author": "Anastasia Boden",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
+   "title": "SCOTUS seeks to limit DOJ’s investigation into Dobbs leak",
+   "link": "https://www.scotusblog.com/2026/12/scotus-seeks-to-limit-dojs-investigation-into-dobbs-leak/",
+   "date": "2026-12-21",
+   "author": "Kelsey Dallas, Nora Collins",
+   "summary": "Plus, the court’s proposed rule changes.",
+   "source": "SCOTUSblog"
+  },
+  {
    "title": "Venezuelan nationals ask Supreme Court to deny Trump administration’s request to end their protected status",
    "link": "https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protec/",
    "date": "2026-12-18",
@@ -657,30 +681,6 @@
    "link": "https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/",
    "date": "2026-12-11",
    "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Supreme Court temporarily pauses lower court ruling preventing Trump administration from ending protections for Venezuelan nationals",
-   "link": "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/",
-   "date": "2026-12-11",
-   "author": "Amy Howe",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "AR-15s, six-packs of beer, terminated grants of asylum, and other criminal law tidbits",
-   "link": "https://www.scotusblog.com/2026/12/ar-15s-six-packs-of-beer-terminated-grants-of-asylum-and-other-criminal-law-tidbits/",
-   "date": "2026-12-11",
-   "author": "Rory Little",
-   "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "Seeking a “win/win” on religious exemptions",
-   "link": "https://www.scotusblog.com/2026/12/seeking-a-winwin-on-religious-exemptions/",
-   "date": "2026-12-11",
-   "author": "Richard Re",
    "summary": "",
    "source": "SCOTUSblog"
   }
