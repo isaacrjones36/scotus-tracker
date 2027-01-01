@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:55:58.470Z",
+ "generatedAt": "2027-01-01T03:49:23.903Z",
  "term": 2026,
  "sources": {
   "oyez": {
@@ -525,6 +525,14 @@
  ],
  "articles": [
   {
+   "title": "Chief justice’s year-end report cautions against “intemperate criticism” of the judiciary",
+   "link": "https://www.scotusblog.com/2026/12/chief-justices-year-end-report-warns-against-intemperate-criticism-of-the-judiciary/",
+   "date": "2026-12-31",
+   "author": "Amy Howe",
+   "summary": "",
+   "source": "SCOTUSblog"
+  },
+  {
    "title": "The Supreme Court wraps up 2026",
    "link": "https://www.scotusblog.com/2026/12/the-supreme-court-wraps-up-2026/",
    "date": "2026-12-31",
@@ -714,14 +722,6 @@
    "date": "2026-12-21",
    "author": "Anastasia Boden",
    "summary": "",
-   "source": "SCOTUSblog"
-  },
-  {
-   "title": "SCOTUS seeks to limit DOJ’s investigation into Dobbs leak",
-   "link": "https://www.scotusblog.com/2026/12/scotus-seeks-to-limit-dojs-investigation-into-dobbs-leak/",
-   "date": "2026-12-21",
-   "author": "Kelsey Dallas, Nora Collins",
-   "summary": "Plus, the court’s proposed rule changes.",
    "source": "SCOTUSblog"
   }
  ]
